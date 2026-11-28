@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelBeta</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="icon" type="image/html" href="imgs/favicon.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <section class="hero">
+      <nav class="navbar">
+        <p>TravelBeta</p>
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="">Explore</a></li>
+          <li><a href="">Contacts</a></li>
+        </ul>
+          <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu">
+    ☰
+  </button>
+      </nav>
+      <div class="hero-content" id="home">
+        <h1>The World is Yours to Explore</h1>
+        <p>
+          Discover beautiful destinations and create unforgettable memories.
+        </p>
+        <button class="explore-btn"><a href="#discover">Explore Destinations</a></button>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-container">
+        <!-- Image gallery -->
+        <div class="about-gallery reveal">
+          <img
+            src="imgs/travelbeta_beach.jpg"
+            class="about-img img-one"
+            alt="Beautiful tropical beach"
+          />
+
+          <div class="about-small-images reveal">
+            <img
+              src="imgs/travelbeta_mountains.jpg"
+              class="about-img"
+              alt="Beautiful mountain destination"
+            />
+
+            <img
+              src="imgs/travelbeta_resort.jpg"
+              class="about-img"
+              alt="Luxury travel destination"
+            />
+          </div>
+        </div>
+
+        <!-- About text -->
+        <div class="about-content reveal">
+          <span class="section-label"> ABOUT TRAVELBETA </span>
+
+          <h2>The world is big. Your next adventure is waiting.</h2>
+
+          <p>
+            There is a whole world out there waiting to be discovered 
+            breathtaking beaches, hidden gems, beautiful cities, and cultures
+            that will leave you inspired.
+          </p>
+
+          <p>
+            At Travelbeta, we believe travel is more than just visiting new
+            places. It is about the stories you collect, the people you meet,
+            the unforgettable moments you experience, and the memories that stay
+            with you long after the journey ends.
+          </p>
+
+          <p>
+            Whether you dream of relaxing beside crystal-clear waters, exploring
+            the charm of a new city, or escaping into the beauty of nature, we
+            are here to help you find a destination that speaks to your soul.
+          </p>
+
+          <p>
+            Your next adventure could be closer than you think. Let Travelbeta
+            inspire you to explore beyond the familiar, discover the
+            extraordinary, and make every journey a story worth telling.
+          </p>
+
+          <h3>The world is calling. Where will you go next?</h3>
+
+          
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="discover-section" id="discover">
+
+  <div class="discover-header">
+    <span>DISCOVER THE WORLD</span>
+
+    <h2>Places that stay with you.</h2>
+
+    <p>
+      From breathtaking landscapes to hidden gems,
+      discover places worth experiencing.
+    </p>
+  </div>
+
+  <!-- First row: moves left -->
+  <div class="destination-row left">
+
+    <div class="destination-track">
+
+      <div class="destination-card">
+        <img src="imgs/bali.jpg" alt="Bali">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/santorini.jpg" alt="Santorini">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/maldives.jpg" alt="Maldives">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/cape-town.jpg" alt="Cape Town">
+      </div>
+
+      
+      <div class="destination-card">
+        <img src="imgs/bali.jpg" alt="Bali">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/santorini.jpg" alt="Santorini">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/maldives.jpg" alt="Maldives">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/cape-town.jpg" alt="Cape Town">
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Second row: moves right -->
+  <div class="destination-row right">
+
+    <div class="destination-track">
+
+      <div class="destination-card">
+        <img src="imgs/kyoto.jpg" alt="Kyoto">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/dubai.jpg" alt="Dubai">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/paris.jpg" alt="Paris">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/rome.jpg" alt="Rome">
+      </div>
+
+      
+      <div class="destination-card">
+        <img src="imgs/kyoto.jpg" alt="Kyoto">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/dubai.jpg" alt="Dubai">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/paris.jpg" alt="Paris">
+      </div>
+
+      <div class="destination-card">
+        <img src="imgs/rome.jpg" alt="Rome">
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<section class="country-section" id="country">
+
+  <div class="country-container">
+
+    <div class="country-heading">
+      <span>YOUR NEXT ADVENTURE</span>
+
+      <h2>Where will your next adventure take you?</h2>
+
+      <p>
+        Search for a country and discover its
+        culture, location and fascinating details.
+      </p>
+    </div>
+
+    <form class="country-search">
+      <input
+        type="text"
+        id="country-input"
+        placeholder="Enter a country name..."
+        required
+      >
+
+      <button type="submit">
+        Explore Country
+      </button>
+    </form>
+
+    <p class="country-message"></p>
+
+    <div class="country-result"></div>
+
+  </div>
+
+</section>
+
+<footer class="travel-footer">
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <a href="#" class="footer-logo">
+        TravelBeta
+      </a>
+
+      <p>
+        Discover beautiful destinations, explore new cultures,
+        and create unforgettable memories with TravelBeta.
+        Your next adventure starts here.
+      </p>
+<!-- 
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div> -->
+    </div>
+
+    <!-- Quick links -->
+    <div class="footer-links">
+      <h3>Explore</h3>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#discover">Destinations</a>
+      <a href="#explore">Explore Countries</a>
+    </div>
+
+    <!-- Travel categories -->
+    <div class="footer-links">
+      <h3>Discover</h3>
+      <a href="#discover">Beautiful Beaches</a>
+      <a href="#discover">Adventure Trips</a>
+      <a href="#discover">Popular Countries</a>
+      <a href="#discover">Travel Inspiration</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-links">
+      <h3>Get in Touch</h3>
+      <a href="mailto:hello@travelbeta.com">Email Us</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact">Send an Inquiry</a>
+    </div>
+
+  </div>
+
+  <!-- Bottom footer -->
+  <div class="footer-bottom">
+    <p>© 2026 TravelBeta. All rights reserved.</p>
+
+    <p>
+      Made for explorers
+     
+    </p>
+  </div>
+</footer>
+
+
+  </body>
+</html>
