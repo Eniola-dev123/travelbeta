@@ -240,9 +240,14 @@ body.dark-mode p {
 body.dark-mode .navbar {
   background-color: #15566a;
 }
-body.dark-mode .explore-countrygit {
+body.dark-mode .explore-country {
   background-color: #fff;
   color: #15566a;
+  text-align: center;
+}
+body.dark-mode .explore-btn {
+  background-color: #15566a;
+  color: #fff;
   text-align: center;
 }
 body.dark-mode .nav-links a {
