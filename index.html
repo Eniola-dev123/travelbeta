@@ -21,14 +21,46 @@
       <nav class="navbar">
         <p>TravelBeta</p>
         <ul class="nav-links">
-          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#home" >Home</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="">Explore</a></li>
+          <li><a href="#discover">Explore</a></li>
           <li><a href="">Contacts</a></li>
         </ul>
+        <div class="icons">
           <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu">
-    ☰
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"  class="menu-open">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5m-16.5 4.5h16.5m-16.5 4.5h16.5m-16.5 4.5h16.5"  />
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="menu-close">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"  />
+</svg>
   </button>
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">
+
+  <!-- Moon icon -->
+  <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg"
+    fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+    stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round"
+      d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75
+      9.75 9.75 0 0 1 8.25 6c0-1.31.26-2.56.748-3.702
+      A9.753 9.753 0 1 0 21.752 15.002Z"/>
+  </svg>
+
+  <!-- Sun icon -->
+  <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg"
+    fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+    stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round"
+      d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25
+      m-.386 6.364-1.591-1.591M12 18.75V21m-6.364-2.636
+      1.591-1.591M3 12h2.25m.386-6.364 1.591 1.591
+      M15.75 12a3.75 3.75 0 1 1-7.5 0
+      3.75 3.75 0 0 1 7.5 0Z"/>
+  </svg>
+
+</button>
+</div>
       </nav>
       <div class="hero-content" id="home">
         <h1>The World is Yours to Explore</h1>
@@ -222,7 +254,7 @@
         required
       >
 
-      <button type="submit">
+      <button class="explore-btn" type="submit">
         Explore Country
       </button>
     </form>

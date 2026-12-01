@@ -104,6 +104,61 @@ html {
 
 /* HAMBURGER BUTTON */
 
+.menu-close {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+    z-index: 1001;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 60vh;
+    background-color: #15566a;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+    z-index: 1000;
+  }
+
+  body.nav-open .nav-links {
+    transform: translateX(0);
+  }
+
+  body.nav-open .menu-open {
+    display: none;
+  }
+
+  body.nav-open .menu-close {
+    display: block;
+  }
+
+  body.nav-open {
+    overflow: hidden;
+  }
+
+  .nav-links {
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+  }
+
+  body.nav-open .nav-links {
+    transform: translateX(0);
+  }
+}
+
 .menu-btn {
   display: none;
 
@@ -112,8 +167,9 @@ html {
 
   cursor: pointer;
 
-  width: 30px;
-  height: 25px;
+  width: 36px;
+  height: 36px;
+  align-items: center;
 
   flex-direction: column;
   justify-content: space-between;
@@ -130,7 +186,82 @@ html {
 
   transition: 0.3s ease;
 }
+/* Theme toggle button */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+.theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  color: #fff;
+}
 
+.theme-toggle svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Hide sun icon initially */
+
+.sun-icon {
+  display: none;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+  background-color: #15566a;
+  color: #ffffff;
+}
+
+/* Change section backgrounds */
+
+body.dark-mode section {
+  background-color: #15566a;
+  color: #ffffff;
+}
+
+/* Change headings and paragraphs */
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p {
+  color: #ffffff;
+}
+
+/* Change navigation */
+
+body.dark-mode .navbar {
+  background-color: #15566a;
+}
+body.dark-mode .explore-btn {
+  background-color: #fff;
+  color: #15566a;
+  text-align: center;
+}
+body.dark-mode .nav-links a {
+  color: #ffffff;
+}
+
+/* Change toggle icon */
+
+body.dark-mode .theme-toggle {
+  color: #ffffff;
+}
+
+body.dark-mode .moon-icon {
+  display: none;
+}
+
+body.dark-mode .sun-icon {
+  display: block;
+}
 /* HERO CONTENT */
 
 .hero-content {
@@ -677,6 +808,7 @@ html {
 .discover-section {
   padding: 100px 0;
   overflow: hidden;
+  margin-top: 2px solid #fff;
 }
 
 .discover-header {

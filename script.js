@@ -103,3 +103,45 @@ document
       getCountryData(country);
     }
   });
+
+// Open and close menu
+menuBtn.addEventListener("click", function () {
+  document.body.classList.toggle("nav-open");
+});
+
+// Close when navigation link is clicked
+navLinks.addEventListener("click", function (e) {
+  if (e.target.closest("a")) {
+    document.body.classList.remove("nav-open");
+  }
+});
+
+// Close when anywhere outside navbar is clicked
+document.addEventListener("click", function (e) {
+  if (
+    document.body.classList.contains("nav-open") &&
+    !e.target.closest(".navbar")
+  ) {
+    document.body.classList.remove("nav-open");
+  }
+});
+
+const themeToggle = document.getElementById("themeToggle");
+
+// Check saved theme
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+  document.body.classList.add("dark-mode");
+}
+
+// Toggle theme
+themeToggle.addEventListener("click", function () {
+  document.body.classList.toggle("dark-mode");
+
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("theme", "dark");
+  } else {
+    localStorage.setItem("theme", "light");
+  }
+});
