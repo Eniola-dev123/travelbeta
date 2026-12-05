@@ -288,13 +288,32 @@ body.dark-mode .nav-links a {
 body.dark-mode .theme-toggle {
   color: #ffffff;
 }
-
-body.dark-mode .moon-icon {
-  display: none;
-}
-
 body.dark-mode .sun-icon {
   display: block;
+}
+/* DARK MODE COUNTRY CARD */
+body.dark-mode .country-card {
+  background-color: #104555;
+}
+
+/* Nigeria heading */
+body.dark-mode .country-info h2 {
+  color: #ffffff;
+}
+
+/* Country information */
+body.dark-mode .country-details p {
+  color: #e5e7eb;
+}
+
+/* Capital, Region, Population, etc. */
+body.dark-mode .country-details strong {
+  color: #ffffff;
+}
+
+/* Official country name */
+body.dark-mode .country-official {
+  color: #ffffff;
 }
 /* HERO CONTENT */
 
@@ -1090,7 +1109,7 @@ body.dark-mode .sun-icon {
 
 .country-info p {
   margin-bottom: 14px;
-  color: #666;
+  color: #15566a;
   font-size: 18px;
 }
 
