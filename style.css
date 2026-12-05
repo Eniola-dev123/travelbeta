@@ -33,18 +33,47 @@ html {
 }
 
 /* NAVBAR */
-
-.navbar {
+.navbar.sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
   width: 100%;
-  padding: 30px 8%;
+  z-index: 1000;
 
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-
-  position: relative;
-  z-index: 100;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
 }
+.navbar.sticky {
+  background: rgba(21, 86, 106, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.navbar.sticky a {
+  color: #fff;
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  background: rgba(255, 255, 255, 0.02);
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 3rem;
+}
+/* Light mode navbar */
 
 .logo {
   color: #f8f6f1;
@@ -72,7 +101,7 @@ html {
 .nav-links a {
   color: #f8f6f1;
   text-decoration: none;
-  font-size: 15px;
+  font-size: 22px;
 
   transition: color 0.3s ease;
 }
@@ -1107,6 +1136,12 @@ body.dark-mode .sun-icon {
 
   .country-info {
     padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .country-section {
+    padding: 0px 15px;
   }
 }
 

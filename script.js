@@ -104,6 +104,23 @@ document
     }
   });
 
+const nav = document.querySelector(".navbar");
+
+const stickyNav = function () {
+  if (window.innerWidth <= 768) {
+    if (window.scrollY > 100) {
+      nav.classList.add("sticky");
+    } else {
+      nav.classList.remove("sticky");
+    }
+  } else {
+    nav.classList.remove("sticky");
+  }
+};
+
+window.addEventListener("scroll", stickyNav);
+window.addEventListener("resize", stickyNav);
+
 // Open and close menu
 menuBtn.addEventListener("click", function () {
   document.body.classList.toggle("nav-open");
