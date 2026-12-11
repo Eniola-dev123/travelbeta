@@ -107,12 +107,8 @@ document
 const nav = document.querySelector(".navbar");
 
 const stickyNav = function () {
-  if (window.innerWidth <= 768) {
-    if (window.scrollY > 100) {
-      nav.classList.add("sticky");
-    } else {
-      nav.classList.remove("sticky");
-    }
+  if (window.scrollY > 100) {
+    nav.classList.add("sticky");
   } else {
     nav.classList.remove("sticky");
   }

@@ -288,6 +288,9 @@ body.dark-mode .nav-links a {
 body.dark-mode .theme-toggle {
   color: #ffffff;
 }
+body.dark-mode .theme-toggle .moon-icon {
+  display: none;
+}
 body.dark-mode .sun-icon {
   display: block;
 }
